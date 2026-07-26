@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello, world — Field Notes</title>
+  <meta name="description" content="The obligatory first post: what this blog is and how it's built.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600&family=Public+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <div id="progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html"><span class="tick">//</span> Field Notes</a>
+      <nav class="site-nav" aria-label="Site">
+        <a href="../index.html">Posts</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article wrap">
+    <header>
+      <p class="meta">Post no. 001 · <time datetime="2026-07-25">July 25, 2026</time></p>
+      <h1>Hello, world</h1>
+    </header>
+
+    <p>Welcome. This is a small blog built with nothing but HTML, CSS, and a few lines of JavaScript — no framework, no build step, no dependencies to update. If you can edit a text file, you can publish here.</p>
+
+    <h2>How this site works</h2>
+    <p>Every post is a single HTML file in the <code>posts/</code> folder. To write a new one, copy an existing post, change the title and the words, and add one entry to the list on the homepage. That's the whole workflow.</p>
+
+    <blockquote>The best blogging system is the one you actually post to.</blockquote>
+
+    <h2>Adding a code block</h2>
+    <p>Code blocks work out of the box, styled like this:</p>
+    <pre><code>cp posts/hello-world.html posts/my-new-post.html
+# edit it, then add it to index.html</code></pre>
+
+    <p>That's it for post number one. Onward.</p>
+
+    <p class="backlink"><a href="../index.html">&larr; Back to all posts</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Your Name</span>
+      <span>Built by hand · hosted on <a href="https://pages.github.com">GitHub Pages</a></span>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
