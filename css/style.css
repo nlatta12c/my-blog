@@ -232,6 +232,68 @@ button:focus-visible {
   z-index: 10;
 }
 
+/* ---------- intake form ---------- */
+.intake-form {
+  margin: 1.5rem 0 2rem;
+  max-width: 26rem;
+}
+.intake-form .hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.intake-form .field {
+  margin-bottom: 1.1rem;
+}
+.intake-form label {
+  display: block;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+  margin-bottom: 0.4rem;
+}
+.intake-form input[type="text"],
+.intake-form input[type="email"] {
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  font-family: "Public Sans", sans-serif;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.intake-form input[type="text"]:focus,
+.intake-form input[type="email"]:focus {
+  outline: 2px solid var(--pine);
+  outline-offset: 1px;
+  border-color: var(--pine);
+}
+.intake-form .submit {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--paper);
+  background: var(--pine);
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.4rem;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+.intake-form .submit:hover { background: var(--ink); }
+.intake-form .submit:disabled { opacity: 0.6; cursor: default; }
+.form-status {
+  margin: 0.9rem 0 0;
+  font-size: 0.92rem;
+}
+.form-status.ok { color: var(--pine); }
+.form-status.err { color: #b3261e; }
+
 /* ---------- footer ---------- */
 .site-footer {
   border-top: 1px solid var(--rule);
